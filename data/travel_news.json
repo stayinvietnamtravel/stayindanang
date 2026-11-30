@@ -1,112 +1,184 @@
 {
-  "last_updated": "2026-11-29T23:27:11.255289+00:00",
+  "last_updated": "2026-11-30T17:39:56.993464+00:00",
   "articles": [
+    {
+      "title": "EVINTRA surpasses 300,000 members and launches redesigned MICE and tourism networking platform",
+      "url": "https://www.traveldailynews.com/mice-industry/evintra-4-0-mice-tourism-network/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-11-30T12:45:25+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "How Walking Tours Are Transforming the Way Travellers Experience Historic Cities",
+      "url": "https://www.traveldailynews.com/column/featured-articles/walking-tours-historic-cities-cultural-tourism/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-11-30T11:48:52+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "North vs. South vs. West Central Area: Which Side of Masjid an-Nabawi Should You Actually Book?",
+      "url": "https://www.traveldailynews.com/column/featured-articles/madinah-central-area-hotels-prophets-mosque/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-11-30T10:37:46+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Amazing Thailand Marathon Bangkok 2026 sets new registration record",
+      "url": "https://www.tatnews.org/2026/11/amazing-thailand-marathon-bangkok-2026-sets-new-registration-record/",
+      "source_id": "tat-news",
+      "publisher": "TAT Newsroom",
+      "published_at": "2026-11-30T08:04:00+00:00",
+      "countries": [
+        "thailand"
+      ]
+    },
+    {
+      "title": "Kenya’s coastal tourism recovery remains uneven as hotel performance diverges",
+      "url": "https://www.traveldailynews.com/destinations/kenya-coastal-tourism-hotel-performance/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-11-30T08:00:30+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "TAP Air Portugal appoints APG as GSA in Croatia",
+      "url": "https://www.traveldailynews.com/aviation/tap-air-portugal-croatia-apg-gsa/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-11-30T07:21:06+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Jamaica shares Tourism 3.0 strategy with visiting Bahamian officials",
+      "url": "https://www.traveldailynews.com/meetings-events/jamaica-tourism-3-0-bahamas/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-11-30T07:04:31+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Hyatt marks 10 years of Me and All Hotels as lifestyle brand expands across Europe",
+      "url": "https://www.traveldailynews.com/hospitality/me-and-all-hotels-anniversary/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-11-30T06:57:50+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "flyadeal expands Yanbu connectivity with new Dammam and Cairo routes",
+      "url": "https://www.traveldailynews.com/aviation/flyadeal-yanbu-routes/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-11-30T06:54:30+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "South Africa records more than one million international tourists in October",
+      "url": "https://www.traveldailynews.com/destinations/south-africa-tourism-october-arrivals/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-11-30T06:51:52+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Milan Malpensa invests over 100m euros in Terminal 1 expansion",
+      "url": "https://www.traveldailynews.com/aviation/milan-malpensa-terminal-1-expansion/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-11-30T06:50:08+00:00",
+      "countries": [
+        "italy"
+      ]
+    },
+    {
+      "title": "Resorts World Sentosa commits S$5 million to tourism AI trials",
+      "url": "https://www.ttgasia.com/2026/11/30/resorts-world-sentosa-commits-s5-million-to-tourism-ai-trials/",
+      "source_id": "ttg-asia",
+      "publisher": "TTG Asia",
+      "published_at": "2026-11-30T06:35:02+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Cordelia Cruises charts Mumbai-Sydney voyage for 2028",
+      "url": "https://www.ttgasia.com/2026/11/30/cordelia-cruises-charts-mumbai-sydney-voyage-for-2028/",
+      "source_id": "ttg-asia",
+      "publisher": "TTG Asia",
+      "published_at": "2026-11-30T06:26:21+00:00",
+      "countries": [
+        "india",
+        "australia"
+      ]
+    },
+    {
+      "title": "Global travel organisations form alliance to improve accessibility",
+      "url": "https://www.ttgasia.com/2026/11/30/global-travel-organisations-form-alliance-to-improve-accessibility/",
+      "source_id": "ttg-asia",
+      "publisher": "TTG Asia",
+      "published_at": "2026-11-30T06:21:47+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Explora Journeys charts five continents for winter 2028-2029",
+      "url": "https://www.ttgasia.com/2026/11/30/explora-journeys-charts-five-continents-for-winter-2028-2029/",
+      "source_id": "ttg-asia",
+      "publisher": "TTG Asia",
+      "published_at": "2026-11-30T06:18:04+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Noor Ahmad Hamid to serve another three years as PATA CEO",
+      "url": "https://www.ttgasia.com/2026/11/30/noor-ahmad-hamid-to-serve-another-three-years-as-pata-ceo/",
+      "source_id": "ttg-asia",
+      "publisher": "TTG Asia",
+      "published_at": "2026-11-30T06:08:54+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "TAT joins Virgin Atlantic Holidays to promote London Heathrow–Phuket service",
+      "url": "https://www.tatnews.org/2026/11/tat-joins-virgin-atlantic-holidays-to-promote-london-heathrow-phuket-service/",
+      "source_id": "tat-news",
+      "publisher": "TAT Newsroom",
+      "published_at": "2026-11-30T03:32:00+00:00",
+      "countries": [
+        "thailand",
+        "united-kingdom"
+      ]
+    },
     {
       "title": "Amid shifting requirements for meetings and events, Archipelago Hotels has the meetings and event facilities to meet these needs",
       "url": "https://www.ttgasia.com/2026/11/30/amid-shifting-requirements-for-meetings-and-events-archipelago-hotels-has-the-meetings-and-event-facilities-to-meet-these-needs/",
       "source_id": "ttg-asia",
       "publisher": "TTG Asia",
       "published_at": "2026-11-29T16:01:29+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Pink is selling: What Miami’s pink yacht boom tells the charter industry about experience-led demand",
-      "url": "https://www.traveldailynews.com/column/featured-articles/pink-is-selling-what-miamis-pink-yacht-boom-tells-the-charter-industry-about-experience-led-demand/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-11-27T14:41:34+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Cruise industry leaders highlight Caribbean expansion and the power of partnerships",
-      "url": "https://www.traveldailynews.com/sea-travel/cruises/caribbean-cruise-expansion-industry-leaders-partnerships/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-11-27T12:44:57+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Desert & Delta Safaris to open Mapula lodge in Botswana in March 2027",
-      "url": "https://www.traveldailynews.com/hotels-lodging/mapula-safari-lodge-botswana/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-11-27T12:31:45+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "HSMAI concluded 9th Commercial Strategy Conference in Dubai",
-      "url": "https://www.traveldailynews.com/meetings-events/hsmai-commercial-strategy-conference-dubai-2026/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-11-27T12:07:54+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Gulf Air to launch four weekly direct flights to Amsterdam in March 2027",
-      "url": "https://www.traveldailynews.com/aviation/gulf-air-direct-flights-amsterdam-march-2027/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-11-27T12:02:56+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Sandos Hotels & Resorts appoints Rigoberto Díaz López as General Manager of Sandos Caracol",
-      "url": "https://www.traveldailynews.com/people/new-appointments/sandos-caracol-appoints-rigoberto-diaz-lopez-general-manager/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-11-27T11:55:09+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Mandarin Oriental breaks ground on new Riviera Maya resort",
-      "url": "https://www.traveldailynews.com/hotels-lodging/mandarin-oriental-kanai-riviera-maya-resort-groundbreaking/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-11-27T11:46:38+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "VisitBritain generates £500 million in additional spending across Britain",
-      "url": "https://www.traveldailynews.com/organizations/visitbritain-500-million-additional-tourism-spending/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-11-27T11:23:09+00:00",
-      "countries": [
-        "united-kingdom"
-      ]
-    },
-    {
-      "title": "Oxford Economics: Finland’s air connectivity supported 48,000 jobs and contributed 4.1bn euros to GDP in 2025",
-      "url": "https://www.traveldailynews.com/statistics-trends/finland-air-connectivity-economic-impact-2025/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-11-27T11:13:09+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "easyJet expands Summer network with six new -Routes and AI Booking Partnership",
-      "url": "https://www.traveldailynews.com/uncategorized/easyjet-summer-routes-ai-booking-muse/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-11-27T10:58:58+00:00",
       "countries": [
         "international"
       ]
@@ -149,57 +221,6 @@
       "published_at": "2026-11-27T05:48:10+00:00",
       "countries": [
         "international"
-      ]
-    },
-    {
-      "title": "Further East to relocate from Bali to Bangkok as RASA in 2027",
-      "url": "https://www.ttgasia.com/2026/11/27/further-east-to-relocate-from-bali-to-bangkok-as-rasa-in-2027/",
-      "source_id": "ttg-asia",
-      "publisher": "TTG Asia",
-      "published_at": "2026-11-27T05:45:05+00:00",
-      "countries": [
-        "thailand",
-        "indonesia"
-      ]
-    },
-    {
-      "title": "Onyx Hospitality Group, BlueQuest to support marine conservation",
-      "url": "https://www.ttgasia.com/2026/11/27/onyx-hospitality-group-bluequest-to-support-marine-conservation/",
-      "source_id": "ttg-asia",
-      "publisher": "TTG Asia",
-      "published_at": "2026-11-27T05:38:57+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Aviation roundup: SriLankan Airlines, Saudia and more",
-      "url": "https://www.ttgasia.com/2026/11/27/aviation-roundup-srilankan-airlines-saudia-and-more/",
-      "source_id": "ttg-asia",
-      "publisher": "TTG Asia",
-      "published_at": "2026-11-27T05:32:57+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "JTB’s expanding universe",
-      "url": "https://www.ttgasia.com/2026/11/26/jtbs-expanding-universe/",
-      "source_id": "ttg-asia",
-      "publisher": "TTG Asia",
-      "published_at": "2026-11-26T03:45:04+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Cebu unveils destination campaign to encourage longer stays",
-      "url": "https://www.ttgasia.com/2026/11/26/cebu-unveils-destination-campaign-to-encourage-longer-stays/",
-      "source_id": "ttg-asia",
-      "publisher": "TTG Asia",
-      "published_at": "2026-11-26T03:30:11+00:00",
-      "countries": [
-        "philippines"
       ]
     },
     {
@@ -281,44 +302,24 @@
       "countries": [
         "thailand"
       ]
-    },
-    {
-      "title": "After Dark in the Kingdom",
-      "url": "https://www.tatnews.org/2026/11/after-dark-in-the-kingdom/",
-      "source_id": "tat-news",
-      "publisher": "TAT Newsroom",
-      "published_at": "2026-11-17T04:28:00+00:00",
-      "countries": [
-        "thailand"
-      ]
-    },
-    {
-      "title": "TAT and ICONSIAM unveil Amazing Thailand Countdown 2027 in Bangkok",
-      "url": "https://www.tatnews.org/2026/11/tat-and-iconsiam-unveil-amazing-thailand-countdown-2027-in-bangkok/",
-      "source_id": "tat-news",
-      "publisher": "TAT Newsroom",
-      "published_at": "2026-11-16T07:28:00+00:00",
-      "countries": [
-        "thailand"
-      ]
     }
   ],
   "sources": {
     "tat-news": {
-      "last_attempt_at": "2026-11-29T23:27:11.255289+00:00",
-      "last_success_at": "2026-11-29T23:27:11.255289+00:00",
+      "last_attempt_at": "2026-11-30T17:39:56.993464+00:00",
+      "last_success_at": "2026-11-30T17:39:56.993464+00:00",
       "status": "ok",
       "count": 10
     },
     "ttg-asia": {
-      "last_attempt_at": "2026-11-29T23:27:11.255289+00:00",
-      "last_success_at": "2026-11-29T23:27:11.255289+00:00",
+      "last_attempt_at": "2026-11-30T17:39:56.993464+00:00",
+      "last_success_at": "2026-11-30T17:39:56.993464+00:00",
       "status": "ok",
       "count": 10
     },
     "travel-daily-news": {
-      "last_attempt_at": "2026-11-29T23:27:11.255289+00:00",
-      "last_success_at": "2026-11-29T23:27:11.255289+00:00",
+      "last_attempt_at": "2026-11-30T17:39:56.993464+00:00",
+      "last_success_at": "2026-11-30T17:39:56.993464+00:00",
       "status": "ok",
       "count": 10
     }
