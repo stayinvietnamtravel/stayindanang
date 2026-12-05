@@ -1,12 +1,72 @@
 {
-  "last_updated": "2026-12-04T14:08:00.413411+00:00",
+  "last_updated": "2026-12-05T00:20:00.739685+00:00",
   "articles": [
+    {
+      "title": "Air France-KLM announces Aravel Group identity ahead of 2027 shareholder vote",
+      "url": "https://www.traveldailynews.com/aviation/aravel-group-rebrand/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-04T14:13:55+00:00",
+      "countries": [
+        "france"
+      ]
+    },
+    {
+      "title": "Slovenia strengthens its visibility in AI-driven travel searches",
+      "url": "https://www.traveldailynews.com/meetings-events/slovenia-ai-tourism/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-04T13:52:13+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "AMGINE appoints Marc-André Brunet to lead product and engineering",
+      "url": "https://www.traveldailynews.com/people/new-appointments/amgine-product-leadership/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-04T13:33:46+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Celestyal appoints Julie White as Chief Commercial Officer",
+      "url": "https://www.traveldailynews.com/people/new-appointments/celestyal-leadership-change/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-04T12:26:25+00:00",
+      "countries": [
+        "international"
+      ]
+    },
     {
       "title": "National Geographic Society and Iridium expand explorer connectivity partnership",
       "url": "https://www.traveldailynews.com/special-interest-travel/national-geographic-iridium-partnership/",
       "source_id": "travel-daily-news",
       "publisher": "TravelDailyNews International",
       "published_at": "2026-12-04T12:05:42+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Hedda Lund Børresen wins European Young Chef Award 2026",
+      "url": "https://www.traveldailynews.com/special-interest-travel/gastronomy/european-young-chef-award-2026/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-04T12:03:10+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "HBX Group appoints Jason Soss as Chief Commercial Officer",
+      "url": "https://www.traveldailynews.com/people/new-appointments/hbx-group-appointment-jason-soss/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-04T11:55:34+00:00",
       "countries": [
         "international"
       ]
@@ -22,51 +82,21 @@
       ]
     },
     {
+      "title": "a&o Hostels reports record summer as international and older guest numbers rise",
+      "url": "https://www.traveldailynews.com/hotels-lodging/ao-hostels-growth/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-04T11:15:36+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
       "title": "World Tourism Film Awards 2026: Global excellence in tourism communication",
       "url": "https://www.traveldailynews.com/meetings-events/world-tourism-film-awards-2026/",
       "source_id": "travel-daily-news",
       "publisher": "TravelDailyNews International",
       "published_at": "2026-12-04T11:04:18+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Bahia Principe Explore Jamaica reopens, bringing 1,500 workers back to work",
-      "url": "https://www.traveldailynews.com/hotels-lodging/bahia-principe-reopening-jamaica/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-04T10:12:29+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Luxury travellers put loyalty before hotel brands, GHA research reveals",
-      "url": "https://www.traveldailynews.com/statistics-trends/luxury-travel-trends-loyalty-hotel-choice/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-04T10:08:52+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Palladium Hotel Group announces five hotel openings for 2027",
-      "url": "https://www.traveldailynews.com/hospitality/palladium-hotel-group-five-openings-2027/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-04T09:34:30+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Bank of America: US international travel spending rises as Asia Gains Ground",
-      "url": "https://www.traveldailynews.com/statistics-trends/us-international-travel-spending-asia-luxury/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-04T09:02:16+00:00",
       "countries": [
         "international"
       ]
@@ -79,36 +109,6 @@
       "published_at": "2026-12-04T08:00:26+00:00",
       "countries": [
         "thailand"
-      ]
-    },
-    {
-      "title": "European airport passenger traffic rises by 1.9% in October 2026",
-      "url": "https://www.traveldailynews.com/statistics-trends/european-air-traffic-october-2026/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-04T07:58:13+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "HomeToGo identifies 70 affordable destinations in its 2027 travel trends report",
-      "url": "https://www.traveldailynews.com/statistics-trends/hometogo-2027-travel-trends/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-04T07:12:53+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Prague leads UK search rankings for overseas Christmas market destinations",
-      "url": "https://www.traveldailynews.com/statistics-trends/prague-christmas-markets-uk-searches/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-04T07:01:02+00:00",
-      "countries": [
-        "international"
       ]
     },
     {
@@ -305,20 +305,20 @@
   ],
   "sources": {
     "tat-news": {
-      "last_attempt_at": "2026-12-04T14:08:00.413411+00:00",
-      "last_success_at": "2026-12-04T14:08:00.413411+00:00",
+      "last_attempt_at": "2026-12-05T00:20:00.739685+00:00",
+      "last_success_at": "2026-12-05T00:20:00.739685+00:00",
       "status": "ok",
       "count": 10
     },
     "ttg-asia": {
-      "last_attempt_at": "2026-12-04T14:08:00.413411+00:00",
-      "last_success_at": "2026-12-04T14:08:00.413411+00:00",
+      "last_attempt_at": "2026-12-05T00:20:00.739685+00:00",
+      "last_success_at": "2026-12-05T00:20:00.739685+00:00",
       "status": "ok",
       "count": 10
     },
     "travel-daily-news": {
-      "last_attempt_at": "2026-12-04T14:08:00.413411+00:00",
-      "last_success_at": "2026-12-04T14:08:00.413411+00:00",
+      "last_attempt_at": "2026-12-05T00:20:00.739685+00:00",
+      "last_success_at": "2026-12-05T00:20:00.739685+00:00",
       "status": "ok",
       "count": 10
     }
