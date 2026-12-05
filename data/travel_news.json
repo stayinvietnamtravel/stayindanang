@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T14:51:11.820076+00:00",
+  "last_updated": "2026-12-05T23:34:36.907427+00:00",
   "articles": [
     {
       "title": "Air France-KLM announces Aravel Group identity ahead of 2027 shareholder vote",
@@ -305,20 +305,20 @@
   ],
   "sources": {
     "tat-news": {
-      "last_attempt_at": "2026-12-05T14:51:11.820076+00:00",
-      "last_success_at": "2026-12-05T14:51:11.820076+00:00",
+      "last_attempt_at": "2026-12-05T23:34:36.907427+00:00",
+      "last_success_at": "2026-12-05T23:34:36.907427+00:00",
       "status": "ok",
       "count": 10
     },
     "ttg-asia": {
-      "last_attempt_at": "2026-12-05T14:51:11.820076+00:00",
-      "last_success_at": "2026-12-05T14:51:11.820076+00:00",
+      "last_attempt_at": "2026-12-05T23:34:36.907427+00:00",
+      "last_success_at": "2026-12-05T23:34:36.907427+00:00",
       "status": "ok",
       "count": 10
     },
     "travel-daily-news": {
-      "last_attempt_at": "2026-12-05T14:51:11.820076+00:00",
-      "last_success_at": "2026-12-05T14:51:11.820076+00:00",
+      "last_attempt_at": "2026-12-05T23:34:36.907427+00:00",
+      "last_success_at": "2026-12-05T23:34:36.907427+00:00",
       "status": "ok",
       "count": 10
     }
