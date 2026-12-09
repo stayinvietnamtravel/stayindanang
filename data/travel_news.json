@@ -1,6 +1,16 @@
 {
-  "last_updated": "2026-12-08T17:22:35.112864+00:00",
+  "last_updated": "2026-12-09T02:59:17.340279+00:00",
   "articles": [
+    {
+      "title": "EU presents first common tourism policy and signs UN Tourism cooperation framework",
+      "url": "https://www.traveldailynews.com/organizations/eu-tourism-policy-un-tourism-framework/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-08T22:02:39+00:00",
+      "countries": [
+        "international"
+      ]
+    },
     {
       "title": "Allen Chastanet calls for shared West Indies tourism brand at CMEx awards",
       "url": "https://www.traveldailynews.com/meetings-events/west-indies-tourism-brand-chastanet-cmex-awards/",
@@ -87,16 +97,6 @@
       "source_id": "travel-daily-news",
       "publisher": "TravelDailyNews International",
       "published_at": "2026-12-08T07:59:03+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Greece and UN Tourism set out two-year cooperation programme ahead of EU Presidency",
-      "url": "https://www.traveldailynews.com/organizations/world-tourism-organization/greece-un-tourism-cooperation-2027-2028/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-08T07:42:59+00:00",
       "countries": [
         "international"
       ]
@@ -306,20 +306,20 @@
   ],
   "sources": {
     "tat-news": {
-      "last_attempt_at": "2026-12-08T17:22:35.112864+00:00",
-      "last_success_at": "2026-12-08T17:22:35.112864+00:00",
+      "last_attempt_at": "2026-12-09T02:59:17.340279+00:00",
+      "last_success_at": "2026-12-09T02:59:17.340279+00:00",
       "status": "ok",
       "count": 10
     },
     "ttg-asia": {
-      "last_attempt_at": "2026-12-08T17:22:35.112864+00:00",
-      "last_success_at": "2026-12-08T17:22:35.112864+00:00",
+      "last_attempt_at": "2026-12-09T02:59:17.340279+00:00",
+      "last_success_at": "2026-12-09T02:59:17.340279+00:00",
       "status": "ok",
       "count": 10
     },
     "travel-daily-news": {
-      "last_attempt_at": "2026-12-08T17:22:35.112864+00:00",
-      "last_success_at": "2026-12-08T17:22:35.112864+00:00",
+      "last_attempt_at": "2026-12-09T02:59:17.340279+00:00",
+      "last_success_at": "2026-12-09T02:59:17.340279+00:00",
       "status": "ok",
       "count": 10
     }
