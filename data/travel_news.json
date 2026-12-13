@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T21:12:11.075405+00:00",
+  "last_updated": "2026-12-13T20:33:08.711050+00:00",
   "articles": [
     {
       "title": "Thailand makes history with the debut of Tomorrowland Thailand 2026",
@@ -305,20 +305,20 @@
   ],
   "sources": {
     "tat-news": {
-      "last_attempt_at": "2026-12-12T21:12:11.075405+00:00",
-      "last_success_at": "2026-12-12T21:12:11.075405+00:00",
+      "last_attempt_at": "2026-12-13T20:33:08.711050+00:00",
+      "last_success_at": "2026-12-13T20:33:08.711050+00:00",
       "status": "ok",
       "count": 10
     },
     "ttg-asia": {
-      "last_attempt_at": "2026-12-12T21:12:11.075405+00:00",
-      "last_success_at": "2026-12-12T21:12:11.075405+00:00",
+      "last_attempt_at": "2026-12-13T20:33:08.711050+00:00",
+      "last_success_at": "2026-12-13T20:33:08.711050+00:00",
       "status": "ok",
       "count": 10
     },
     "travel-daily-news": {
-      "last_attempt_at": "2026-12-12T21:12:11.075405+00:00",
-      "last_success_at": "2026-12-12T21:12:11.075405+00:00",
+      "last_attempt_at": "2026-12-13T20:33:08.711050+00:00",
+      "last_success_at": "2026-12-13T20:33:08.711050+00:00",
       "status": "ok",
       "count": 10
     }
