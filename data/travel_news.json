@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T16:26:41.816892+00:00",
+  "last_updated": "2026-12-16T23:37:41.071471+00:00",
   "articles": [
     {
       "title": "The Companion Vienna joins Design Hotels portfolio",
@@ -305,20 +305,20 @@
   ],
   "sources": {
     "tat-news": {
-      "last_attempt_at": "2026-12-16T16:26:41.816892+00:00",
-      "last_success_at": "2026-12-16T01:41:47.538844+00:00",
-      "status": "unavailable",
+      "last_attempt_at": "2026-12-16T23:37:41.071471+00:00",
+      "last_success_at": "2026-12-16T23:37:41.071471+00:00",
+      "status": "ok",
       "count": 10
     },
     "ttg-asia": {
-      "last_attempt_at": "2026-12-16T16:26:41.816892+00:00",
-      "last_success_at": "2026-12-16T16:26:41.816892+00:00",
+      "last_attempt_at": "2026-12-16T23:37:41.071471+00:00",
+      "last_success_at": "2026-12-16T23:37:41.071471+00:00",
       "status": "ok",
       "count": 10
     },
     "travel-daily-news": {
-      "last_attempt_at": "2026-12-16T16:26:41.816892+00:00",
-      "last_success_at": "2026-12-16T16:26:41.816892+00:00",
+      "last_attempt_at": "2026-12-16T23:37:41.071471+00:00",
+      "last_success_at": "2026-12-16T23:37:41.071471+00:00",
       "status": "ok",
       "count": 10
     }
