@@ -1,42 +1,162 @@
 {
-  "last_updated": "2026-12-14T23:46:38.087541+00:00",
+  "last_updated": "2026-12-16T01:41:47.538844+00:00",
   "articles": [
     {
-      "title": "Ryanair restricts booking changes after data breach as TUI investigates potential exposure",
-      "url": "https://www.traveldailynews.com/aviation/ryanair-data-breach-booking-restrictions/",
+      "title": "How a travel software development company proves ROI: 10 best custom builders ranked",
+      "url": "https://www.traveldailynews.com/column/featured-articles/travel-software-development-companies-roi-ranking/",
       "source_id": "travel-daily-news",
       "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-14T11:58:11+00:00",
+      "published_at": "2026-12-15T15:49:31+00:00",
       "countries": [
         "international"
       ]
     },
     {
-      "title": "UMusic Hotel Tulum and ODEA House of Music prepare for December opening",
-      "url": "https://www.traveldailynews.com/hotels-lodging/umusic-hotel-tulum-odea-opening/",
+      "title": "Thai vs. Aroma vs. Swedish: Choosing the Right Outcall Massage Style",
+      "url": "https://www.traveldailynews.com/column/featured-articles/outcall-massage-styles-thai-aromatherapy-swedish/",
       "source_id": "travel-daily-news",
       "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-14T11:19:56+00:00",
+      "published_at": "2026-12-15T15:39:47+00:00",
+      "countries": [
+        "thailand"
+      ]
+    },
+    {
+      "title": "6 Companies to Plan Guided Coach and Cruise Tours Through Europe With",
+      "url": "https://www.traveldailynews.com/column/featured-articles/european-coach-cruise-tours-operators/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-15T15:25:21+00:00",
       "countries": [
         "international"
       ]
     },
     {
-      "title": "What DERTOUR expects for Summer 2027",
-      "url": "https://www.traveldailynews.com/statistics-trends/dertour-summer-2027-travel-trends/",
+      "title": "The Voices: Andreas González de Peverelli Luschi – Building hospitality beyond the restaurant",
+      "url": "https://www.traveldailynews.com/column/articles/andreas-gonzalez-de-peverelli-luschi-hospitality/",
       "source_id": "travel-daily-news",
       "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-14T10:28:02+00:00",
+      "published_at": "2026-12-15T15:24:47+00:00",
       "countries": [
         "international"
       ]
     },
     {
-      "title": "Concord Hospitality promotes Andrew Holmes to Senior Vice President of Operations",
-      "url": "https://www.traveldailynews.com/people/new-appointments/concord-hospitality-andrew-holmes-promotion/",
+      "title": "The Detroit EDITION to open in Summer 2027 at Hudson’s Detroit",
+      "url": "https://www.traveldailynews.com/hotels-lodging/the-detroit-edition-hotel-opening-2027/",
       "source_id": "travel-daily-news",
       "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-14T09:37:07+00:00",
+      "published_at": "2026-12-15T12:29:42+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "MINISO opens pop-up store at",
+      "url": "https://www.traveldailynews.com/aviation/miniso-bahrain-international-airport-store/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-15T12:04:10+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Residence Inn by Marriott Ormond Beach Oceanfront opens in Florida",
+      "url": "https://www.traveldailynews.com/hotels-lodging/residence-inn-ormond-beach-oceanfront-opening/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-15T11:42:03+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Tenuta di Menelao to join The Luxury Collection in Puglia in 2027",
+      "url": "https://www.traveldailynews.com/hotels-lodging/tenuta-di-menelao-luxury-collection-puglia/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-15T11:33:22+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Park Hyatt Riviera Maya introduces the brand’s first luxury all-inclusive concept",
+      "url": "https://www.traveldailynews.com/hospitality/park-hyatt-riviera-maya-luxury-all-inclusive/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-15T11:00:43+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Tomorrowland Thailand 2026 generates over 5 billion Baht in economic impact",
+      "url": "https://www.tatnews.org/2026/12/tomorrowland-thailand-2026-generates-over-5-billion-baht-in-economic-impact/",
+      "source_id": "tat-news",
+      "publisher": "TAT Newsroom",
+      "published_at": "2026-12-15T09:35:00+00:00",
+      "countries": [
+        "thailand"
+      ]
+    },
+    {
+      "title": "Gulf Air unveils new cabin crew uniform inspired by its golden falcon",
+      "url": "https://www.traveldailynews.com/aviation/gulf-air-cabin-crew-uniform-2027/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-15T09:21:33+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Vijit Chao Phraya 2026 delivers 5.44 billion Baht boost to the Thai economy",
+      "url": "https://www.tatnews.org/2026/12/vijit-chao-phraya-2026-delivers-5-44-billion-baht-boost-to-the-thai-economy/",
+      "source_id": "tat-news",
+      "publisher": "TAT Newsroom",
+      "published_at": "2026-12-15T08:32:00+00:00",
+      "countries": [
+        "thailand"
+      ]
+    },
+    {
+      "title": "Artotel Group sets sights on wellness and luxury segments",
+      "url": "https://www.ttgasia.com/2026/12/15/artotel-group-sets-sights-on-wellness-and-luxury-segments/",
+      "source_id": "ttg-asia",
+      "publisher": "TTG Asia",
+      "published_at": "2026-12-15T04:46:13+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "The Anam introduces loyalty programme across Vietnam resorts",
+      "url": "https://www.ttgasia.com/2026/12/15/the-anam-introduces-loyalty-programme-across-vietnam-resorts/",
+      "source_id": "ttg-asia",
+      "publisher": "TTG Asia",
+      "published_at": "2026-12-15T04:43:34+00:00",
+      "countries": [
+        "vietnam"
+      ]
+    },
+    {
+      "title": "A Better Me to unveil wellness retreats in Singapore",
+      "url": "https://www.ttgasia.com/2026/12/15/a-better-me-to-unveil-wellness-retreats-in-singapore/",
+      "source_id": "ttg-asia",
+      "publisher": "TTG Asia",
+      "published_at": "2026-12-15T04:41:25+00:00",
+      "countries": [
+        "singapore"
+      ]
+    },
+    {
+      "title": "Avani+ Khao Lak adds fitness, padel facilities",
+      "url": "https://www.ttgasia.com/2026/12/15/avani-khao-lak-adds-fitness-padel-facilities/",
+      "source_id": "ttg-asia",
+      "publisher": "TTG Asia",
+      "published_at": "2026-12-15T04:38:04+00:00",
       "countries": [
         "international"
       ]
@@ -49,66 +169,6 @@
       "published_at": "2026-12-14T09:30:00+00:00",
       "countries": [
         "thailand"
-      ]
-    },
-    {
-      "title": "Charlestowne Hotels takes over management of Wyoming Inn in Jackson Hole",
-      "url": "https://www.traveldailynews.com/hotels-lodging/charlestowne-hotels-wyoming-inn-management/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-14T09:28:26+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Celebrity River Cruises unveils dining, entertainment and onboard experiences for 2027",
-      "url": "https://www.traveldailynews.com/sea-travel/cruises/celebrity-river-cruises-onboard-experiences/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-14T08:49:25+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "TravelCoop and Blue Bay Travel extend partnership with new five-year agreement",
-      "url": "https://www.traveldailynews.com/tour-operators/travelcoop-blue-bay-partnership/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-14T07:46:27+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "World of Hyatt and Etihad Guest expand loyalty partnership",
-      "url": "https://www.traveldailynews.com/hospitality/hyatt-and-etihad-guest-loyalty-partnership/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-14T07:36:55+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Peru secures US$245.22m in financing to expand tourism infrastructure",
-      "url": "https://www.traveldailynews.com/infrastructure/cusco-choquequirao-tourism-corridor/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-14T07:33:24+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Argentina faces Christmas flight disruption as unions announce strikes at 24 airports",
-      "url": "https://www.traveldailynews.com/aviation/airport-strikes-argentina-christmas-2026/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-14T07:22:31+00:00",
-      "countries": [
-        "international"
       ]
     },
     {
@@ -192,46 +252,6 @@
       ]
     },
     {
-      "title": "Aviation roundup: Cathay Pacific, Scoot and more",
-      "url": "https://www.ttgasia.com/2026/12/11/aviation-roundup-cathay-pacific-scoot-and-more/",
-      "source_id": "ttg-asia",
-      "publisher": "TTG Asia",
-      "published_at": "2026-12-11T05:01:06+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Plaza Premium opens new landside lounge at Hong Kong airport",
-      "url": "https://www.ttgasia.com/2026/12/11/plaza-premium-opens-new-landside-lounge-at-hong-kong-airport/",
-      "source_id": "ttg-asia",
-      "publisher": "TTG Asia",
-      "published_at": "2026-12-11T04:56:06+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Halal In Travel Global Summit plans South Asia edition in Nepal",
-      "url": "https://www.ttgasia.com/2026/12/10/halal-in-travel-global-summit-plans-south-asia-edition-in-nepal/",
-      "source_id": "ttg-asia",
-      "publisher": "TTG Asia",
-      "published_at": "2026-12-10T07:20:11+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Banyan Tree Escape to unveil private island retreat in Indonesia in 2027",
-      "url": "https://www.ttgasia.com/2026/12/10/banyan-tree-escape-to-unveil-private-island-retreat-in-indonesia-in-2027/",
-      "source_id": "ttg-asia",
-      "publisher": "TTG Asia",
-      "published_at": "2026-12-10T07:15:13+00:00",
-      "countries": [
-        "indonesia"
-      ]
-    },
-    {
       "title": "TAT celebrates PAPER Asia launch in Bangkok with LISA as inaugural cover star",
       "url": "https://www.tatnews.org/2026/12/tat-celebrates-paper-asia-launch-in-bangkok-with-lisa-as-inaugural-cover-star/",
       "source_id": "tat-news",
@@ -281,44 +301,24 @@
       "countries": [
         "thailand"
       ]
-    },
-    {
-      "title": "MICHELIN Guide Culinary Pop-Up Experience marks a decade of MICHELIN Guide Thailand",
-      "url": "https://www.tatnews.org/2026/12/michelin-guide-culinary-pop-up-experience-marks-a-decade-of-michelin-guide-thailand/",
-      "source_id": "tat-news",
-      "publisher": "TAT Newsroom",
-      "published_at": "2026-12-03T11:26:44+00:00",
-      "countries": [
-        "thailand"
-      ]
-    },
-    {
-      "title": "Thailand celebrates UNESCO inscription of Chud Thai as intangible cultural heritage",
-      "url": "https://www.tatnews.org/2026/12/thailand-celebrates-unesco-inscription-of-chud-thai-as-intangible-cultural-heritage/",
-      "source_id": "tat-news",
-      "publisher": "TAT Newsroom",
-      "published_at": "2026-12-02T05:57:28+00:00",
-      "countries": [
-        "thailand"
-      ]
     }
   ],
   "sources": {
     "tat-news": {
-      "last_attempt_at": "2026-12-14T23:46:38.087541+00:00",
-      "last_success_at": "2026-12-14T23:46:38.087541+00:00",
+      "last_attempt_at": "2026-12-16T01:41:47.538844+00:00",
+      "last_success_at": "2026-12-16T01:41:47.538844+00:00",
       "status": "ok",
       "count": 10
     },
     "ttg-asia": {
-      "last_attempt_at": "2026-12-14T23:46:38.087541+00:00",
-      "last_success_at": "2026-12-14T23:46:38.087541+00:00",
+      "last_attempt_at": "2026-12-16T01:41:47.538844+00:00",
+      "last_success_at": "2026-12-16T01:41:47.538844+00:00",
       "status": "ok",
       "count": 10
     },
     "travel-daily-news": {
-      "last_attempt_at": "2026-12-14T23:46:38.087541+00:00",
-      "last_success_at": "2026-12-14T23:46:38.087541+00:00",
+      "last_attempt_at": "2026-12-16T01:41:47.538844+00:00",
+      "last_success_at": "2026-12-16T01:41:47.538844+00:00",
       "status": "ok",
       "count": 10
     }
