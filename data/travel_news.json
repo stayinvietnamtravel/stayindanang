@@ -1,6 +1,56 @@
 {
-  "last_updated": "2026-12-17T12:00:34.300284+00:00",
+  "last_updated": "2026-12-17T21:35:44.746881+00:00",
   "articles": [
+    {
+      "title": "Inside Homeground China: How a Local Operations Team Is Rethinking Private China Tours",
+      "url": "https://www.traveldailynews.com/column/featured-articles/homeground-china-private-tours-inbound-tourism/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-17T14:25:00+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Create Cinematic Paragliding Videos Over Mountain Labbndscapes",
+      "url": "https://www.traveldailynews.com/column/featured-articles/ai-paragliding-videos-adventure-tourism-marketing/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-17T13:49:55+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Concord Hospitality promotes Lisa Garner to Regional Vice President of Operations",
+      "url": "https://www.traveldailynews.com/people/new-appointments/lisa-garner-concord-hospitality-regional-vice-president/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-17T13:23:41+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "FITUR Experience 2027 to explore trends shaping experiential tourism",
+      "url": "https://www.traveldailynews.com/fairs-exhibitions/fitur-experience-2027-experiential-tourism-trends/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-17T13:05:30+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "UNITE HERE Local 11 calls for Flying Food Group’s removal from UN Global Compact",
+      "url": "https://www.traveldailynews.com/aviation/flying-food-group-lax-un-global-compact-complaint/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-17T12:56:20+00:00",
+      "countries": [
+        "international"
+      ]
+    },
     {
       "title": "Which State Decides Custody After a Seattle Move?",
       "url": "https://www.traveldailynews.com/column/featured-articles/washington-child-custody-jurisdiction-relocation/",
@@ -47,56 +97,6 @@
       "source_id": "travel-daily-news",
       "publisher": "TravelDailyNews International",
       "published_at": "2026-12-17T10:20:42+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Delano Residences Marrakech launches sales of 79 luxury villas",
-      "url": "https://www.traveldailynews.com/hotels-lodging/delano-residences-marrakech-luxury-villas-sales-launch/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-17T10:03:27+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Norwegian Cruise Line Holdings expects strong Caribbean and Latin American cruise growth",
-      "url": "https://www.traveldailynews.com/sea-travel/cruises/caribbean-cruise-growth-nclh-ceo-outlook/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-17T08:03:57+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Brussels Airport welcomes 1.8m passengers in November, up 2.3%",
-      "url": "https://www.traveldailynews.com/aviation/brussels-airport-passengers-november-2026/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-17T07:53:58+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Slovenia gains AI visibility as ChatGPT and Gemini highlight the destination",
-      "url": "https://www.traveldailynews.com/statistics-trends/slovenia-ai-visibility-stb-study-2026/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-17T07:40:27+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "What’s the Deadline If a Chicago City Vehicle Hits You?",
-      "url": "https://www.traveldailynews.com/column/featured-articles/illinois-municipal-accident-claims-chicago/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-17T07:29:05+00:00",
       "countries": [
         "international"
       ]
@@ -305,20 +305,20 @@
   ],
   "sources": {
     "tat-news": {
-      "last_attempt_at": "2026-12-17T12:00:34.300284+00:00",
-      "last_success_at": "2026-12-17T12:00:34.300284+00:00",
+      "last_attempt_at": "2026-12-17T21:35:44.746881+00:00",
+      "last_success_at": "2026-12-17T21:35:44.746881+00:00",
       "status": "ok",
       "count": 10
     },
     "ttg-asia": {
-      "last_attempt_at": "2026-12-17T12:00:34.300284+00:00",
-      "last_success_at": "2026-12-17T12:00:34.300284+00:00",
+      "last_attempt_at": "2026-12-17T21:35:44.746881+00:00",
+      "last_success_at": "2026-12-17T21:35:44.746881+00:00",
       "status": "ok",
       "count": 10
     },
     "travel-daily-news": {
-      "last_attempt_at": "2026-12-17T12:00:34.300284+00:00",
-      "last_success_at": "2026-12-17T12:00:34.300284+00:00",
+      "last_attempt_at": "2026-12-17T21:35:44.746881+00:00",
+      "last_success_at": "2026-12-17T21:35:44.746881+00:00",
       "status": "ok",
       "count": 10
     }
