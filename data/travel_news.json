@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T13:44:03.684098+00:00",
+  "last_updated": "2026-12-21T23:53:16.815002+00:00",
   "articles": [
     {
       "title": "Sakon Nakhon Christmas Star Parade returns as a Signature Thailand Event",
@@ -9,6 +9,106 @@
       "published_at": "2026-12-21T10:23:00+00:00",
       "countries": [
         "thailand"
+      ]
+    },
+    {
+      "title": "Canadian MPs to join airport workers in nationwide action against privatisation plan",
+      "url": "https://www.traveldailynews.com/aviation/canada-airport-privatisation-protest/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-21T07:04:11+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Finnish Art Nouveau castle to open as eight-suite luxury hotel",
+      "url": "https://www.traveldailynews.com/hotels-lodging/castle-hotel-majvik-finland-opening/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-21T06:55:50+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Kenya introduces biometric e-gates and 3D scanners at Nairobi Airport",
+      "url": "https://www.traveldailynews.com/aviation/jkia-airport-technology-biometric-gates/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-21T06:55:13+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Minor International sells Coperama to Aramark to strengthen balance sheet",
+      "url": "https://www.traveldailynews.com/hospitality/minor-international-coperama-sale-aramark/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-21T06:52:06+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Copa Airlines to launch four weekly flights to Phoenix in May 2027",
+      "url": "https://www.traveldailynews.com/aviation/copa-airlines-phoenix-route/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-21T06:46:23+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Expedia Cruises announces AI and digital investments for franchise network",
+      "url": "https://www.traveldailynews.com/sea-travel/cruises/expedia-cruises-technology-investments/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-21T06:43:00+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "HSMAI Foundation research highlights the future of hospitality talent ahead of 2027",
+      "url": "https://www.traveldailynews.com/statistics-trends/hospitality-talent-trends-hsmai-research-2027/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-21T06:41:15+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Aman announces first urban sanctuary in Rome",
+      "url": "https://www.traveldailynews.com/hotels-lodging/aman-rome-urban-sanctuary/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-21T06:38:01+00:00",
+      "countries": [
+        "italy"
+      ]
+    },
+    {
+      "title": "Grand Hyatt Los Cabos debuts with 12 dining concepts and Ernie Els-designed golf",
+      "url": "https://www.traveldailynews.com/hotels-lodging/grand-hyatt-opens-first-los-cabos-resort-with-301-rooms-and-suites/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-21T06:32:00+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "D-8 adopts Lagos Declaration to strengthen regional tourism cooperation",
+      "url": "https://www.traveldailynews.com/meetings-events/d8-tourism-cooperation-lagos-declaration/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-21T06:28:08+00:00",
+      "countries": [
+        "international"
       ]
     },
     {
@@ -77,106 +177,6 @@
       "source_id": "ttg-asia",
       "publisher": "TTG Asia",
       "published_at": "2026-12-21T02:00:10+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "FS Group plans 200 billion euros investment and new European high-speed routes",
-      "url": "https://www.traveldailynews.com/ground-transportation/fs-group-investment-200-billion-euros-plan-by-2036/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-18T13:01:32+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Ian Fleming International Airport to support Jamaica’s luxury tourism growth",
-      "url": "https://www.traveldailynews.com/aviation/ian-fleming-international-airport-luxury-tourism/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-18T12:41:49+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "International business travel arrivals forecast to grow 11.2% in 2027, WTTC says",
-      "url": "https://www.traveldailynews.com/mice-industry/business-travel/international-business-travel-growth-2027/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-18T12:02:39+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Hyatt to bring The Unbound Collection to Brazil with Pulso Hotel Faria Lima",
-      "url": "https://www.traveldailynews.com/hotels-lodging/pulso-hotel-faria-lima-hyatt-brazil/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-18T12:02:25+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Jered Fournier joins National Tour Association’s 2027 Board of Directors",
-      "url": "https://www.traveldailynews.com/people/new-appointments/jered-fournier-nta-board-directors/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-18T12:02:09+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Margaritaville Lake Resort promotes Jessica Aucoin to Sales and Marketing Director",
-      "url": "https://www.traveldailynews.com/people/new-appointments/jessica-aucoin-sales-marketing-director/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-18T11:42:10+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Argentina and Brazil lead tourism growth in the Southern Cone for Summer 2026/27",
-      "url": "https://www.traveldailynews.com/statistics-trends/southern-cone-tourism-growth-2026-27/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-18T11:02:05+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Cyprus Airways launches direct Munich – Larnaca flights",
-      "url": "https://www.traveldailynews.com/aviation/cyprus-airways-munich-larnaca-flights/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-18T10:33:27+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Mediterranean summer routes without crowds: Luxury cruise lines with smaller ports and late evening stays",
-      "url": "https://www.traveldailynews.com/column/featured-articles/mediterranean-summer-routes-without-crowds-luxury-cruise-lines-with-smaller-ports-and-late-evening-stays/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-18T09:56:06+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "European Commission proposes VAT changes affecting international TOs",
-      "url": "https://www.traveldailynews.com/tour-operators/eu-vat-tourism-proposal/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-18T09:55:11+00:00",
       "countries": [
         "international"
       ]
@@ -304,21 +304,21 @@
   ],
   "sources": {
     "tat-news": {
-      "last_attempt_at": "2026-12-21T13:44:03.684098+00:00",
-      "last_success_at": "2026-12-21T13:44:03.684098+00:00",
+      "last_attempt_at": "2026-12-21T23:53:16.815002+00:00",
+      "last_success_at": "2026-12-21T23:53:16.815002+00:00",
       "status": "ok",
       "count": 10
     },
     "ttg-asia": {
-      "last_attempt_at": "2026-12-21T13:44:03.684098+00:00",
-      "last_success_at": "2026-12-21T13:44:03.684098+00:00",
+      "last_attempt_at": "2026-12-21T23:53:16.815002+00:00",
+      "last_success_at": "2026-12-21T23:53:16.815002+00:00",
       "status": "ok",
       "count": 10
     },
     "travel-daily-news": {
-      "last_attempt_at": "2026-12-21T13:44:03.684098+00:00",
-      "last_success_at": "2026-12-20T20:51:53.886421+00:00",
-      "status": "unavailable",
+      "last_attempt_at": "2026-12-21T23:53:16.815002+00:00",
+      "last_success_at": "2026-12-21T23:53:16.815002+00:00",
+      "status": "ok",
       "count": 10
     }
   }
