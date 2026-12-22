@@ -1,6 +1,26 @@
 {
-  "last_updated": "2026-12-22T13:07:03.964908+00:00",
+  "last_updated": "2026-12-22T22:36:23.472729+00:00",
   "articles": [
+    {
+      "title": "US Congress passes SAFEGUARDS Act to reinvest passenger security fees in airport infrastructure",
+      "url": "https://www.traveldailynews.com/associations/us-airport-security-fees-safeguards-act/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-22T13:32:41+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Luxury Travel in Finland: Divánta Launches a One-Host Concierge in Lapland",
+      "url": "https://www.traveldailynews.com/column/featured-articles/divanta-expands-options-for-luxury-travel-in-lapland/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-22T13:24:48+00:00",
+      "countries": [
+        "international"
+      ]
+    },
     {
       "title": "European Commission adopts FABEC performance targets for 2025–2029",
       "url": "https://www.traveldailynews.com/aviation/fabec-performance-plan-rp4-approval/",
@@ -87,26 +107,6 @@
       "source_id": "travel-daily-news",
       "publisher": "TravelDailyNews International",
       "published_at": "2026-12-22T08:00:49+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Marriott Hotels to make Cartagena debut through Hoteles Estelar agreement",
-      "url": "https://www.traveldailynews.com/hotels-lodging/marriott-hotels-cartagena-debut/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-22T06:56:12+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Smartwings launches four new routes from Prague and resumes Dubai flights",
-      "url": "https://www.traveldailynews.com/aviation/smartwings-new-routes-prague-london-amsterdam-kosice-chisinau/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-22T06:55:48+00:00",
       "countries": [
         "international"
       ]
@@ -304,20 +304,20 @@
   ],
   "sources": {
     "tat-news": {
-      "last_attempt_at": "2026-12-22T13:07:03.964908+00:00",
-      "last_success_at": "2026-12-22T13:07:03.964908+00:00",
+      "last_attempt_at": "2026-12-22T22:36:23.472729+00:00",
+      "last_success_at": "2026-12-22T22:36:23.472729+00:00",
       "status": "ok",
       "count": 10
     },
     "ttg-asia": {
-      "last_attempt_at": "2026-12-22T13:07:03.964908+00:00",
-      "last_success_at": "2026-12-22T13:07:03.964908+00:00",
+      "last_attempt_at": "2026-12-22T22:36:23.472729+00:00",
+      "last_success_at": "2026-12-22T22:36:23.472729+00:00",
       "status": "ok",
       "count": 10
     },
     "travel-daily-news": {
-      "last_attempt_at": "2026-12-22T13:07:03.964908+00:00",
-      "last_success_at": "2026-12-22T13:07:03.964908+00:00",
+      "last_attempt_at": "2026-12-22T22:36:23.472729+00:00",
+      "last_success_at": "2026-12-22T22:36:23.472729+00:00",
       "status": "ok",
       "count": 10
     }
