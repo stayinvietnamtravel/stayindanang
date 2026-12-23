@@ -1,6 +1,16 @@
 {
-  "last_updated": "2026-12-23T12:50:49.760968+00:00",
+  "last_updated": "2026-12-23T22:23:04.718603+00:00",
   "articles": [
+    {
+      "title": "Eve Air Mobility completes full eVTOL transition to wing-borne flight",
+      "url": "https://www.traveldailynews.com/aviation/eve-evtol-transition-wing-borne-flight/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-23T13:03:36+00:00",
+      "countries": [
+        "international"
+      ]
+    },
     {
       "title": "Arkteran secures $19m growth investment from Mayfair Equity Partners",
       "url": "https://www.traveldailynews.com/technology/arkteran-growth-investment-mayfair-equity-partners/",
@@ -17,6 +27,16 @@
       "source_id": "travel-daily-news",
       "publisher": "TravelDailyNews International",
       "published_at": "2026-12-23T12:16:07+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Beckons acquires Churchill Wild, expanding is global luxury travel portfolio",
+      "url": "https://www.traveldailynews.com/tour-operators/beckons-acquires-churchill-wild/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-23T12:06:21+00:00",
       "countries": [
         "international"
       ]
@@ -67,26 +87,6 @@
       "source_id": "travel-daily-news",
       "publisher": "TravelDailyNews International",
       "published_at": "2026-12-23T08:16:44+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "Canada hotels record 11th consecutive month of RevPAR growth",
-      "url": "https://www.traveldailynews.com/statistics-trends/canada-hotels-revpar-growth-november-2026/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-23T07:59:30+00:00",
-      "countries": [
-        "canada"
-      ]
-    },
-    {
-      "title": "Visit Monaco joins WTTC as a Destination Partner",
-      "url": "https://www.traveldailynews.com/mice-industry/cvbs/visit-monaco-wttc-destination-partner/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-23T07:33:51+00:00",
       "countries": [
         "international"
       ]
@@ -294,20 +294,20 @@
   ],
   "sources": {
     "tat-news": {
-      "last_attempt_at": "2026-12-23T12:50:49.760968+00:00",
-      "last_success_at": "2026-12-22T22:36:23.472729+00:00",
-      "status": "unavailable",
+      "last_attempt_at": "2026-12-23T22:23:04.718603+00:00",
+      "last_success_at": "2026-12-23T22:23:04.718603+00:00",
+      "status": "ok",
       "count": 10
     },
     "ttg-asia": {
-      "last_attempt_at": "2026-12-23T12:50:49.760968+00:00",
-      "last_success_at": "2026-12-23T12:50:49.760968+00:00",
+      "last_attempt_at": "2026-12-23T22:23:04.718603+00:00",
+      "last_success_at": "2026-12-23T22:23:04.718603+00:00",
       "status": "ok",
       "count": 10
     },
     "travel-daily-news": {
-      "last_attempt_at": "2026-12-23T12:50:49.760968+00:00",
-      "last_success_at": "2026-12-23T12:50:49.760968+00:00",
+      "last_attempt_at": "2026-12-23T22:23:04.718603+00:00",
+      "last_success_at": "2026-12-23T22:23:04.718603+00:00",
       "status": "ok",
       "count": 9
     }
