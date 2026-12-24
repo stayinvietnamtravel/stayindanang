@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T12:55:03.187937+00:00",
+  "last_updated": "2026-12-24T22:18:04.178832+00:00",
   "articles": [
     {
       "title": "Rome and Milan airports expect over six million festive passengers",
@@ -119,6 +119,16 @@
       "published_at": "2026-12-24T03:00:24+00:00",
       "countries": [
         "international"
+      ]
+    },
+    {
+      "title": "TAT announces Amazing Thailand Countdown in ‘Ayothaya’ 2027 and nationwide New Year celebrations",
+      "url": "https://www.tatnews.org/2026/12/tat-announces-amazing-thailand-countdown-in-ayothaya-2027-and-nationwide-new-year-celebrations/",
+      "source_id": "tat-news",
+      "publisher": "TAT Newsroom",
+      "published_at": "2026-12-24T02:58:00+00:00",
+      "countries": [
+        "thailand"
       ]
     },
     {
@@ -290,34 +300,24 @@
       "countries": [
         "thailand"
       ]
-    },
-    {
-      "title": "TAT welcomes launch of SAS’s first-ever direct flights to Krabi and Phuket",
-      "url": "https://www.tatnews.org/2026/12/tat-welcomes-launch-of-sass-first-ever-direct-flights-to-krabi-and-phuket/",
-      "source_id": "tat-news",
-      "publisher": "TAT Newsroom",
-      "published_at": "2026-12-11T07:15:26+00:00",
-      "countries": [
-        "thailand"
-      ]
     }
   ],
   "sources": {
     "tat-news": {
-      "last_attempt_at": "2026-12-24T12:55:03.187937+00:00",
-      "last_success_at": "2026-12-23T22:23:04.718603+00:00",
-      "status": "unavailable",
+      "last_attempt_at": "2026-12-24T22:18:04.178832+00:00",
+      "last_success_at": "2026-12-24T22:18:04.178832+00:00",
+      "status": "ok",
       "count": 10
     },
     "ttg-asia": {
-      "last_attempt_at": "2026-12-24T12:55:03.187937+00:00",
-      "last_success_at": "2026-12-24T12:55:03.187937+00:00",
+      "last_attempt_at": "2026-12-24T22:18:04.178832+00:00",
+      "last_success_at": "2026-12-24T22:18:04.178832+00:00",
       "status": "ok",
       "count": 10
     },
     "travel-daily-news": {
-      "last_attempt_at": "2026-12-24T12:55:03.187937+00:00",
-      "last_success_at": "2026-12-24T12:55:03.187937+00:00",
+      "last_attempt_at": "2026-12-24T22:18:04.178832+00:00",
+      "last_success_at": "2026-12-24T22:18:04.178832+00:00",
       "status": "ok",
       "count": 10
     }
