@@ -1,92 +1,132 @@
 {
-  "last_updated": "2026-12-23T22:23:04.718603+00:00",
+  "last_updated": "2026-12-24T12:55:03.187937+00:00",
   "articles": [
     {
-      "title": "Eve Air Mobility completes full eVTOL transition to wing-borne flight",
-      "url": "https://www.traveldailynews.com/aviation/eve-evtol-transition-wing-borne-flight/",
+      "title": "Rome and Milan airports expect over six million festive passengers",
+      "url": "https://www.traveldailynews.com/aviation/airports-in-italy-record-festive-traffic-2026/",
       "source_id": "travel-daily-news",
       "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-23T13:03:36+00:00",
+      "published_at": "2026-12-24T10:09:03+00:00",
+      "countries": [
+        "italy"
+      ]
+    },
+    {
+      "title": "Germany strengthens tourism outlook ahead of FITUR 2027",
+      "url": "https://www.traveldailynews.com/fairs-exhibitions/tourism-in-germany-market-outlook-fitur-2027/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-24T09:53:30+00:00",
+      "countries": [
+        "germany"
+      ]
+    },
+    {
+      "title": "CTO and Miami Dade College partner to advance tourism education",
+      "url": "https://www.traveldailynews.com/education/caribbean-tourism-education-cto-miami-dade-college/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-24T09:43:47+00:00",
       "countries": [
         "international"
       ]
     },
     {
-      "title": "Arkteran secures $19m growth investment from Mayfair Equity Partners",
-      "url": "https://www.traveldailynews.com/technology/arkteran-growth-investment-mayfair-equity-partners/",
+      "title": "Atout France restructures global network as Eurostar faces cybersecurity challenges",
+      "url": "https://www.traveldailynews.com/destinations/french-tourism-industry-atout-france-eurostar-2027/",
       "source_id": "travel-daily-news",
       "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-23T12:50:13+00:00",
+      "published_at": "2026-12-24T09:33:23+00:00",
+      "countries": [
+        "france"
+      ]
+    },
+    {
+      "title": "Canada’s winter travel market faces shifting demand and operational pressures",
+      "url": "https://www.traveldailynews.com/uncategorized/canadian-winter-travel-market-2026-2027/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-24T09:27:01+00:00",
+      "countries": [
+        "canada"
+      ]
+    },
+    {
+      "title": "Brazil surpasses 2027 tourism target as aviation and business travel expand",
+      "url": "https://www.traveldailynews.com/statistics-trends/tourism-in-brazil-record-growth-2026/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-24T09:17:11+00:00",
       "countries": [
         "international"
       ]
     },
     {
-      "title": "Royalton Hotels & Resorts introduces AI-powered concierge across its resorts",
-      "url": "https://www.traveldailynews.com/technology/royalton-ai-concierge/",
+      "title": "Morocco posts strong tourism growth as Christmas bookings surge 32.2%",
+      "url": "https://www.traveldailynews.com/statistics-trends/tourism-in-morocco-record-growth-2026/",
       "source_id": "travel-daily-news",
       "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-23T12:16:07+00:00",
+      "published_at": "2026-12-24T09:10:27+00:00",
       "countries": [
         "international"
       ]
     },
     {
-      "title": "Beckons acquires Churchill Wild, expanding is global luxury travel portfolio",
-      "url": "https://www.traveldailynews.com/tour-operators/beckons-acquires-churchill-wild/",
+      "title": "Egypt records strong tourism growth as Hurghada outperforms Cairo",
+      "url": "https://www.traveldailynews.com/statistics-trends/tourism-in-egypt-growth-hurghada-2026/",
       "source_id": "travel-daily-news",
       "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-23T12:06:21+00:00",
+      "published_at": "2026-12-24T09:03:37+00:00",
       "countries": [
         "international"
       ]
     },
     {
-      "title": "Aeroflot confirms year-round direct flights to Seychelles in 2027",
-      "url": "https://www.traveldailynews.com/aviation/aeroflot-year-round-seychelles-flights-2027/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-23T11:36:09+00:00",
+      "title": "SpiceJet crisis puts Indian travel agents in limbo",
+      "url": "https://www.ttgasia.com/2026/12/24/spicejet-crisis-puts-indian-travel-agents-in-limbo/",
+      "source_id": "ttg-asia",
+      "publisher": "TTG Asia",
+      "published_at": "2026-12-24T08:52:42+00:00",
       "countries": [
         "international"
       ]
     },
     {
-      "title": "4 Best Private Jet Brokers for Executive Assistants Who Book Frequent Flights in 2027",
-      "url": "https://www.traveldailynews.com/column/featured-articles/private-jet-brokers-executive-assistants/",
+      "title": "MGallery and LIKA Group sign alpine resort and branded residences development in Davos",
+      "url": "https://www.traveldailynews.com/hotels-lodging/mgallery-davos-resort-residences/",
       "source_id": "travel-daily-news",
       "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-23T10:51:05+00:00",
+      "published_at": "2026-12-24T07:09:49+00:00",
       "countries": [
         "international"
       ]
     },
     {
-      "title": "EU plans ETIAS launch for second quarter of 2027",
-      "url": "https://www.traveldailynews.com/regional-news/europe/etias-launch-2027/",
+      "title": "Vista expands US private aviation fleet with its first Bombardier Challenger 3500",
+      "url": "https://www.traveldailynews.com/aviation/vista-bombardier-challenger-3500/",
       "source_id": "travel-daily-news",
       "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-23T09:13:23+00:00",
+      "published_at": "2026-12-24T07:07:01+00:00",
       "countries": [
         "international"
       ]
     },
     {
-      "title": "FITUR LGBT+ 2027 highlights destinations and new tourism opportunities",
-      "url": "https://www.traveldailynews.com/fairs-exhibitions/fitur-lgbt-2027-destinations-tourism-opportunities/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-23T08:33:16+00:00",
+      "title": "IATA-led pilot to test new financing model for sustainable aviation fuel",
+      "url": "https://www.ttgasia.com/2026/12/24/iata-led-pilot-to-test-new-financing-model-for-sustainable-aviation-fuel/",
+      "source_id": "ttg-asia",
+      "publisher": "TTG Asia",
+      "published_at": "2026-12-24T03:00:24+00:00",
       "countries": [
         "international"
       ]
     },
     {
-      "title": "Chapman Freeborn appoints Yvonne Lugo as VP Passenger Charters – Americas",
-      "url": "https://www.traveldailynews.com/people/new-appointments/chapman-freeborn-yvonne-lugo-vice-president-americas/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-23T08:16:44+00:00",
+      "title": "Anantara Golden Triangle unveils new Explorer Tent",
+      "url": "https://www.ttgasia.com/2026/12/24/anantara-golden-triangle-unveils-new-explorer-tent/",
+      "source_id": "ttg-asia",
+      "publisher": "TTG Asia",
+      "published_at": "2026-12-24T02:30:15+00:00",
       "countries": [
         "international"
       ]
@@ -202,26 +242,6 @@
       ]
     },
     {
-      "title": "Her way",
-      "url": "https://www.ttgasia.com/2026/12/21/her-way/",
-      "source_id": "ttg-asia",
-      "publisher": "TTG Asia",
-      "published_at": "2026-12-21T05:00:54+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "IHG to bring InterContinental brand to Yogyakarta in 2028",
-      "url": "https://www.ttgasia.com/2026/12/21/ihg-to-bring-intercontinental-brand-to-yogyakarta-in-2028/",
-      "source_id": "ttg-asia",
-      "publisher": "TTG Asia",
-      "published_at": "2026-12-21T04:00:16+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
       "title": "Thailand Countdown 2027 lights up cities and coastlines nationwide",
       "url": "https://www.tatnews.org/2026/12/thailand-countdown-2027-lights-up-cities-and-coastlines-nationwide/",
       "source_id": "tat-news",
@@ -229,16 +249,6 @@
       "published_at": "2026-12-21T03:42:32+00:00",
       "countries": [
         "thailand"
-      ]
-    },
-    {
-      "title": "Explora Journeys charts fleet growth and river cruise expansion",
-      "url": "https://www.ttgasia.com/2026/12/21/explora-journeys-charts-fleet-growth-and-river-cruise-expansion/",
-      "source_id": "ttg-asia",
-      "publisher": "TTG Asia",
-      "published_at": "2026-12-21T03:00:51+00:00",
-      "countries": [
-        "international"
       ]
     },
     {
@@ -294,22 +304,22 @@
   ],
   "sources": {
     "tat-news": {
-      "last_attempt_at": "2026-12-23T22:23:04.718603+00:00",
+      "last_attempt_at": "2026-12-24T12:55:03.187937+00:00",
       "last_success_at": "2026-12-23T22:23:04.718603+00:00",
-      "status": "ok",
+      "status": "unavailable",
       "count": 10
     },
     "ttg-asia": {
-      "last_attempt_at": "2026-12-23T22:23:04.718603+00:00",
-      "last_success_at": "2026-12-23T22:23:04.718603+00:00",
+      "last_attempt_at": "2026-12-24T12:55:03.187937+00:00",
+      "last_success_at": "2026-12-24T12:55:03.187937+00:00",
       "status": "ok",
       "count": 10
     },
     "travel-daily-news": {
-      "last_attempt_at": "2026-12-23T22:23:04.718603+00:00",
-      "last_success_at": "2026-12-23T22:23:04.718603+00:00",
+      "last_attempt_at": "2026-12-24T12:55:03.187937+00:00",
+      "last_success_at": "2026-12-24T12:55:03.187937+00:00",
       "status": "ok",
-      "count": 9
+      "count": 10
     }
   }
 }
