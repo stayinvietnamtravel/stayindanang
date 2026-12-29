@@ -1,6 +1,16 @@
 {
-  "last_updated": "2026-12-29T14:09:28.338615+00:00",
+  "last_updated": "2026-12-29T22:55:16.868864+00:00",
   "articles": [
+    {
+      "title": "Unplugging to Focus: Why Your Next Vacation Belongs Behind a Camera Lens",
+      "url": "https://www.traveldailynews.com/column/featured-articles/photography-holidays-creative-escape-workplace-stress/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-29T14:23:17+00:00",
+      "countries": [
+        "international"
+      ]
+    },
     {
       "title": "LOT Polish Airlines expands its network with new Warsaw–Shanghai route",
       "url": "https://www.traveldailynews.com/aviation/lot-polish-airlines-shanghai/",
@@ -27,6 +37,16 @@
       "source_id": "travel-daily-news",
       "publisher": "TravelDailyNews International",
       "published_at": "2026-12-29T10:52:02+00:00",
+      "countries": [
+        "international"
+      ]
+    },
+    {
+      "title": "Best PPC agencies for travel companies that bid on margin over gross bookings",
+      "url": "https://www.traveldailynews.com/column/featured-articles/best-ppc-agencies-for-travel-companies-that-bid-on-margin-over-gross-bookings/",
+      "source_id": "travel-daily-news",
+      "publisher": "TravelDailyNews International",
+      "published_at": "2026-12-29T10:45:42+00:00",
       "countries": [
         "international"
       ]
@@ -77,26 +97,6 @@
       "source_id": "travel-daily-news",
       "publisher": "TravelDailyNews International",
       "published_at": "2026-12-29T09:29:07+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "flydubai launches first direct UAE flights to Atyrau and Tyumen",
-      "url": "https://www.traveldailynews.com/aviation/flydubai-direct-flights-atyrau-tyumen/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-29T09:03:37+00:00",
-      "countries": [
-        "international"
-      ]
-    },
-    {
-      "title": "KM Malta Airlines launches direct Malta – Cairo flights in March 2027",
-      "url": "https://www.traveldailynews.com/aviation/km-malta-airlines-cairo-flights/",
-      "source_id": "travel-daily-news",
-      "publisher": "TravelDailyNews International",
-      "published_at": "2026-12-29T08:38:37+00:00",
       "countries": [
         "international"
       ]
@@ -304,20 +304,20 @@
   ],
   "sources": {
     "tat-news": {
-      "last_attempt_at": "2026-12-29T14:09:28.338615+00:00",
-      "last_success_at": "2026-12-29T14:09:28.338615+00:00",
+      "last_attempt_at": "2026-12-29T22:55:16.868864+00:00",
+      "last_success_at": "2026-12-29T22:55:16.868864+00:00",
       "status": "ok",
       "count": 10
     },
     "ttg-asia": {
-      "last_attempt_at": "2026-12-29T14:09:28.338615+00:00",
-      "last_success_at": "2026-12-29T14:09:28.338615+00:00",
+      "last_attempt_at": "2026-12-29T22:55:16.868864+00:00",
+      "last_success_at": "2026-12-29T22:55:16.868864+00:00",
       "status": "ok",
       "count": 10
     },
     "travel-daily-news": {
-      "last_attempt_at": "2026-12-29T14:09:28.338615+00:00",
-      "last_success_at": "2026-12-29T14:09:28.338615+00:00",
+      "last_attempt_at": "2026-12-29T22:55:16.868864+00:00",
+      "last_success_at": "2026-12-29T22:55:16.868864+00:00",
       "status": "ok",
       "count": 10
     }
