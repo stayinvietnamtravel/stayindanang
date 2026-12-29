@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T15:00:01.829163+00:00",
+  "last_updated": "2026-12-29T01:20:28.924385+00:00",
   "articles": [
     {
       "title": "US strikes on Cuba disrupt international airline operations",
@@ -304,20 +304,20 @@
   ],
   "sources": {
     "tat-news": {
-      "last_attempt_at": "2026-12-28T15:00:01.829163+00:00",
-      "last_success_at": "2026-12-28T15:00:01.829163+00:00",
+      "last_attempt_at": "2026-12-29T01:20:28.924385+00:00",
+      "last_success_at": "2026-12-29T01:20:28.924385+00:00",
       "status": "ok",
       "count": 10
     },
     "ttg-asia": {
-      "last_attempt_at": "2026-12-28T15:00:01.829163+00:00",
-      "last_success_at": "2026-12-28T15:00:01.829163+00:00",
+      "last_attempt_at": "2026-12-29T01:20:28.924385+00:00",
+      "last_success_at": "2026-12-29T01:20:28.924385+00:00",
       "status": "ok",
       "count": 10
     },
     "travel-daily-news": {
-      "last_attempt_at": "2026-12-28T15:00:01.829163+00:00",
-      "last_success_at": "2026-12-28T15:00:01.829163+00:00",
+      "last_attempt_at": "2026-12-29T01:20:28.924385+00:00",
+      "last_success_at": "2026-12-29T01:20:28.924385+00:00",
       "status": "ok",
       "count": 10
     }
